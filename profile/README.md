@@ -2,17 +2,17 @@
 
 # ZodHub
 
-**Herramientas de escritorio sencillas, honestas y respetuosas con tu privacidad.**
+**Desktop tools that are simple, honest and respectful of your privacy.**
 
 </div>
 
 ---
 
-## ZodHub CleanPC — mantenimiento para Mac y Windows
+## ZodHub CleanPC — maintenance for Mac and Windows
 
-Limpia caches, libera espacio, encuentra duplicados, desinstala de verdad y automatiza el mantenimiento de tu equipo. Sin humo, sin telemetria y 100 por cien en local. Motor en Rust; se actualiza sola en los dos sistemas.
+Clear out caches, free up space, find duplicates, uninstall properly and automate the boring parts. No smoke, no telemetry, 100 per cent local. Rust engine; it updates itself on both systems.
 
-**[Descargar para Mac](https://github.com/zodhub-app/clean/releases/latest)** — **[Descargar para Windows](https://github.com/zodhub-app/clean/releases/latest)** — [Web](https://zodhub-app.github.io/clean/) — [Guia de instalacion](https://github.com/zodhub-app/clean/blob/main/docs/INSTALACION.md) — [Codigo y capturas](https://github.com/zodhub-app/clean)
+**[Download for Mac](https://github.com/zodhub-app/clean/releases/latest)** — **[Download for Windows](https://github.com/zodhub-app/clean/releases/latest)** — [Website](https://zodhub-app.github.io/clean/en/) — [Install guide](https://github.com/zodhub-app/clean/blob/main/docs/INSTALL.md) — [Code and screenshots](https://github.com/zodhub-app/clean)
 
 <img src="https://raw.githubusercontent.com/zodhub-app/clean/main/docs/screenshot-resumen.png" width="820" alt="ZodHub CleanPC" />
 
@@ -20,14 +20,14 @@ Limpia caches, libera espacio, encuentra duplicados, desinstala de verdad y auto
 
 ---
 
-### Por que es distinto
+### Why it is different
 
 | | |
 | --- | --- |
-| **Local-first** | Los analisis y las limpiezas ocurren en tu equipo. Nada sale de el. |
-| **Cero telemetria** | No medimos que usas, ni cuanto, ni cuando. |
-| **Honesto** | Si un dato no existe se muestra un guion, nunca un valor inventado. |
-| **Tu decides** | Nada se elimina sin que lo confirmes, y el borrado es permanente. |
-| **Codigo consultable** | Puedes revisar que hace el programa antes de fiarte de el. |
+| **Local-first** | Scans and cleanups happen on your machine. Nothing leaves it. |
+| **Zero telemetry** | We don't measure what you use, how much, or when. |
+| **Honest** | If a value doesn't exist it shows a dash, never a made-up number. |
+| **You decide** | Nothing is deleted without your confirmation, and deletion is permanent. |
+| **Inspectable code** | You can review what the program does before trusting it. |
 
-<sub>Tu equipo, sencillamente limpio y seguro.</sub>
+<sub>Your machine, simply clean and safe. — [Leer en español](https://github.com/zodhub-app/clean/blob/main/README.es.md)</sub>
